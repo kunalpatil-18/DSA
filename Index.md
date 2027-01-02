@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## String
+- [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Longest Common Prefix](./LeetCode/Easy/Longest%20Common%20Prefix) - *Easy*
 
 ## Binary Search
